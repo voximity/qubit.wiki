@@ -1,1 +1,1 @@
-issa qubit docz
+Welcome to the Qubit documentation. This is temporary, until a better documentation system is established on its website. Here, you can find documentation for most documentation-requiring commands.
