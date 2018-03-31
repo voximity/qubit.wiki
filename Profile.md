@@ -11,11 +11,11 @@ The profile command is used to display your own profile.
     
 `\profile [username]`
 
-To display another person's profile do "\profile" followed by mentioning said user.
+Used to display another person's profile do "\profile" followed by mentioning said user.
 
 **Example:** `\profile @FakeUser#2534`
 
-will give you the profile of FakeUser
+Will give you the profile of FakeUser
 
 `\profile bio <content>`
 
