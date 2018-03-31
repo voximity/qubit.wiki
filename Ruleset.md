@@ -1,5 +1,3 @@
-# RULESET
-
 ## Description
 A ruleset is a set of rules that the bot has to follow in terms of responding to commands in different channels. Rulesets are used to either restrict the bot from responding to certain commands in certain channels or permitting certain commands to be used in these channels. 
 
