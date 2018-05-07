@@ -25,4 +25,4 @@ The daily command gives you an amount of <img src="https://i.imgur.com/qgQrp1k.p
 
 
 
-### STILL BEING WRITTEN
+### STILL UNDER CONSTRUCTION
