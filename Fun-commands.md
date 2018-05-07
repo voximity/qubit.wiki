@@ -2,4 +2,14 @@ Commands labeled "Fun" can be found using the `\cmds fun` command are primarily 
 
 ## Commands
 
+**Betting**
+
+Betting is a bigger chain of commands and will be covered in the future on another page.
+
+**Cat**
+
+The `\cat` command is a simple command that pulls a random picture of a cat from [here](http://www.random.cat/).
+
+
+
 ### STILL BEING WRITTEN
