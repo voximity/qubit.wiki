@@ -20,5 +20,9 @@ Coinflip is a simple command. Typing `\coinflip` will give you either "heads" or
 
 **Daily**
 
-The daily command gives you an amount of 
+The daily command gives you an amount of <img src="https://i.imgur.com/qgQrp1k.png" width="24px"/> which will be covered together with clans and betting.
+
+
+
+
 ### STILL BEING WRITTEN
