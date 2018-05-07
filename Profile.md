@@ -27,7 +27,6 @@ will set your bio to display "Hi my name is FakeUser!"
       
 `\profile status <content>`
 
-
 The status subcommand sets the status part of your profile. The status is meant for a shorter description of how you are
 at the moment but can be used in any way you want. Besides the character limit being 140 the same rules apply for status as do for bios
       
