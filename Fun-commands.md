@@ -4,12 +4,21 @@ Commands labeled "Fun" can be found using the `\cmds fun` command are primarily 
 
 **Betting**
 
-Betting is a bigger chain of commands and will be covered in the future on another page.
+Betting commands are a part of a bigger chain of commands and will be covered in the future on another page.
 
 **Cat**
 
 The `\cat` command is a simple command that pulls a random picture of a cat from [here](http://www.random.cat/).
 
+**Clans**
 
+Clan commands are a part of a bigger chain of commands and will be covered in the future on another page.
 
+**Coinflip**
+
+Coinflip is a simple command. Typing `\coinflip` will give you either "heads" or "tails" and there's a 50% chance 
+
+**Daily**
+
+The daily command gives you an amount of 
 ### STILL BEING WRITTEN
