@@ -2,6 +2,8 @@ Qubit supports creating custom commands and keywords using BitScript, which is j
 
 ***
 
+`boolean table.contains(table table, object obj)`: Checks if the table contains the object.
+
 Objects are global and are read-only. Attempts to modify them will result in an error.
 
 ### Discord object
@@ -21,6 +23,14 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `string discord.user.nickname`: The script invoker's nickname, if any.
 `string discord.user.discriminator`: The script invoker's 4-digit discriminator or DiscordTag.
 `string discord.user.id`: The script invoker's ID.
+`table discord.user.roles`: A table of role objects this user possesses.
+`table discord.user.permissions`: A table of lowerCaseCamelCase permissions this user possesses, like `administrator` or `manageMessages`.
 `void discord.user.kick()`: Kicks the script invoker from the server.
 `void discord.user.giveRole(string role)`: Gives the user the specified role. Not case-sensitive and can be shortened name.
 `void discord.user.takeRole(string role)`: Takes the specified role from the user.
+`boolean discord.user.hasRole(string role)`: Whether or not the user has the specified role.
+
+### Role object
+`string name`: Name of the role.
+`string id`: The role's snowflake ID.
+`int position`: The position of the role. Can be used with `table.sort` like `table.sort(discord.user.roles, function(a, b) return a.position > b.position end)`
