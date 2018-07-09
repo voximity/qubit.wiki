@@ -7,6 +7,7 @@ Qubit supports creating custom commands and keywords using BitScript, which is j
 Objects are global and are read-only. Attempts to modify them will result in an error.
 
 ### Discord object
+#### Methods
 `void discord.reply(object obj)`: Sends a message to the script invoker channel.
 
 `void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed. The table of fields must be a table of field objects, that contain a `title` and `content` property each.
@@ -16,8 +17,12 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `void discord.send(object obj, string channel = nil)`: Sends a message with the specified content as `obj`. If no channel is specified, then the channel the invocation message was sent in will be used and serve the same purpose as `discord.reply`.
 
 ### Message object
+#### Fields
 `string discord.message.content`: The content of the message.
+
 `string discord.message.args`: The arguments from the message invocation, if any. Usually blank.
+
+#### Methods
 `void discord.message.delete()`: Deletes the invoker's message.
 
 `void discord.message.reply(object obj)`: Mirror of `discord.reply`.
@@ -25,13 +30,20 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `void discord.message.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Mirror of `discord.replyEmbed`
 
 ### User object
+#### Fields
 `string discord.user.name`: The script invoker's username.
+
 `string discord.user.nickname`: The script invoker's nickname, if any.
+
 `string discord.user.discriminator`: The script invoker's 4-digit discriminator or DiscordTag.
+
 `string discord.user.id`: The script invoker's ID.
+
 `table discord.user.roles`: A table of role objects this user possesses.
+
 `table discord.user.permissions`: A table of lowerCaseCamelCase permissions this user possesses, like `administrator` or `manageMessages`.
 
+#### Methods
 `void discord.user.kick()`: Kicks the script invoker from the server.
 
 `void discord.user.giveRole(string role)`: Gives the user the specified role. Not case-sensitive and can be shortened name.
@@ -41,6 +53,7 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `boolean discord.user.hasRole(string role)`: Whether or not the user has the specified role.
 
 ### Role object
+#### Fields
 `string name`: Name of the role.
 `string id`: The role's snowflake ID.
 `int position`: The position of the role. Can be used with `table.sort` like `table.sort(discord.user.roles, function(a, b) return a.position > b.position end)`
