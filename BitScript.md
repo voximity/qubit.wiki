@@ -10,6 +10,7 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `void discord.reply(object obj)`: Sends a message to the script invoker channel.
 `void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed. The table of fields must be a table of field objects, that contain a `title` and `content` property each.
 `string discord.prompt(string message)`: Prompts the user with the specified message. If the user does not respond, an error is thrown.
+`void discord.send(object obj, string channel = nil)`: Sends a message with the specified content as `obj`. If no channel is specified, then the channel the invocation message was sent in will be used and serve the same purpose as `discord.reply`.
 
 ### Message object
 `string discord.message.content`: The content of the message.
