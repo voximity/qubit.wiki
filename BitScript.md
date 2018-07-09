@@ -55,5 +55,7 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 ### Role object
 #### Fields
 `string name`: Name of the role.
+
 `string id`: The role's snowflake ID.
+
 `int position`: The position of the role. Can be used with `table.sort` like `table.sort(discord.user.roles, function(a, b) return a.position > b.position end)`
