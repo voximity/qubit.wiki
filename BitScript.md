@@ -6,9 +6,8 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 
 ### Discord object
 `void discord.reply(object obj)`: Sends a message to the script invoker channel.
-
-`void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed.
-The table of fields must be a table of field objects, that contain a `title` and `content` property each.
+`void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed. The table of fields must be a table of field objects, that contain a `title` and `content` property each.
+`string discord.prompt(string message)`: Prompts the user with the specified message. If the user does not respond, an error is thrown.
 
 ### Message object
 `string discord.message.content`: The content of the message.
@@ -23,3 +22,5 @@ The table of fields must be a table of field objects, that contain a `title` and
 `string discord.user.discriminator`: The script invoker's 4-digit discriminator or DiscordTag.
 `string discord.user.id`: The script invoker's ID.
 `void discord.user.kick()`: Kicks the script invoker from the server.
+`void discord.user.giveRole(string role)`: Gives the user the specified role. Not case-sensitive and can be shortened name.
+`void discord.user.takeRole(string role)`: Takes the specified role from the user.
