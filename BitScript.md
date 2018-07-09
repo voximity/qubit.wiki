@@ -1,0 +1,25 @@
+Qubit supports creating custom commands and keywords using BitScript, which is just Lua with some extra Discord features. Below is documentation on how to use it.
+
+***
+
+Objects are global and are read-only. Attempts to modify them will result in an error.
+
+### Discord object
+`void discord.reply(object obj)`: Sends a message to the script invoker channel.
+
+`void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed.
+The table of fields must be a table of field objects, that contain a `title` and `content` property each.
+
+### Message object
+`string discord.message.content`: The content of the message.
+`string discord.message.args`: The arguments from the message invocation, if any. Usually blank.
+`void discord.message.delete()`: Deletes the invoker's message.
+`void discord.message.reply(object obj)`: Mirror of `discord.reply`.
+`void discord.message.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Mirror of `discord.replyEmbed`
+
+### User object
+`string discord.user.name`: The script invoker's username.
+`string discord.user.nickname`: The script invoker's nickname, if any.
+`string discord.user.discriminator`: The script invoker's 4-digit discriminator or DiscordTag.
+`string discord.user.id`: The script invoker's ID.
+`void discord.user.kick()`: Kicks the script invoker from the server.
