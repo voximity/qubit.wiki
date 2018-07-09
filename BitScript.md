@@ -8,15 +8,20 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 
 ### Discord object
 `void discord.reply(object obj)`: Sends a message to the script invoker channel.
+
 `void discord.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Sends a message containing an embed. The table of fields must be a table of field objects, that contain a `title` and `content` property each.
+
 `string discord.prompt(string message)`: Prompts the user with the specified message. If the user does not respond, an error is thrown.
+
 `void discord.send(object obj, string channel = nil)`: Sends a message with the specified content as `obj`. If no channel is specified, then the channel the invocation message was sent in will be used and serve the same purpose as `discord.reply`.
 
 ### Message object
 `string discord.message.content`: The content of the message.
 `string discord.message.args`: The arguments from the message invocation, if any. Usually blank.
 `void discord.message.delete()`: Deletes the invoker's message.
+
 `void discord.message.reply(object obj)`: Mirror of `discord.reply`.
+
 `void discord.message.replyEmbed(string title, string description, table fields = {}, int color = nil)`: Mirror of `discord.replyEmbed`
 
 ### User object
@@ -26,9 +31,13 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 `string discord.user.id`: The script invoker's ID.
 `table discord.user.roles`: A table of role objects this user possesses.
 `table discord.user.permissions`: A table of lowerCaseCamelCase permissions this user possesses, like `administrator` or `manageMessages`.
+
 `void discord.user.kick()`: Kicks the script invoker from the server.
+
 `void discord.user.giveRole(string role)`: Gives the user the specified role. Not case-sensitive and can be shortened name.
+
 `void discord.user.takeRole(string role)`: Takes the specified role from the user.
+
 `boolean discord.user.hasRole(string role)`: Whether or not the user has the specified role.
 
 ### Role object
