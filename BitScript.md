@@ -20,6 +20,16 @@ Objects are global and are read-only. Attempts to modify them will result in an 
 
 ## Objects
 
+### Custom variable object
+#### Methods
+`object cvar.get(string name, string userId)`: Gets a custom variable based on its name and the parent user ID, like the ID of the user.
+
+`void cvar.set(string name, object value, string userId)`: Sets a custom variable with any object type as above.
+
+`void cvar.unset(string name, string userId)`: Unsets a custom variable for this user, permanently removing it from the database.
+
+`void cvar.unsetAll(string name)`: Unsets a custom variable from every user who has a value of it.
+
 ### Discord object
 #### Methods
 `void discord.reply(object obj)`: Sends a message to the script invoker channel.
