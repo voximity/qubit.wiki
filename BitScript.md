@@ -1,5 +1,16 @@
 Qubit supports creating custom commands and keywords using BitScript, which is just Lua with some extra Discord features. Below is documentation on how to use it.
 
+## Capabilities
+BitScript is capable of high-level Discord API interaction, allowing for very comprehensive and extensive custom commands and additional functionality for your server. Here are just a few possibilities of what BitScript can do:
+
+- Custom currency for your server
+- Messaging system
+- Warning-based automoderation
+- Prompt and store information
+- Give out roles
+- Loop through data
+- ...basically anything you want it to do that isn't completely outrageous
+
 ***
 
 `boolean table.contains(table table, object obj)`: Checks if the table contains the object.
