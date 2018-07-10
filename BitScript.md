@@ -13,9 +13,12 @@ BitScript is capable of high-level Discord API interaction, allowing for very co
 
 ***
 
+# API Documentation
 `boolean table.contains(table table, object obj)`: Checks if the table contains the object.
 
 Objects are global and are read-only. Attempts to modify them will result in an error.
+
+## Objects
 
 ### Discord object
 #### Methods
