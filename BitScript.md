@@ -11,6 +11,16 @@ BitScript is capable of high-level Discord API interaction, allowing for very co
 - Loop through data
 - ...basically anything you want it to do that isn't completely outrageous
 
+## Limitations
+
+BitScript is heavily sandboxed. It does not allow metatables, any of the base libraries (besides math and table), or environment manipulation. If you see a need for one of these features, please contact me (voximity#9999).
+
+BitScript also has an instruction limit to prevent infinite loops and tremendously complicated scripts. It is decently high for free and can be boosted even higher with Qubit Deluxe.
+
+Almost every implemented method in BitScript interacts with some form of remote endpoint, be it Discord or Qubit's database. There is a limitation of 5 endpoint calls per execution. Some endpoints are worth more or less endpoint calls. If you need to send a lot of data in one call, use an embed or compact all of your data into one message.
+
+Improper use of BitScript will have the feature permanently disabled for any servers you own.
+
 ***
 
 # API Documentation
